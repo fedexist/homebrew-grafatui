@@ -1,23 +1,23 @@
 class Grafatui < Formula
   desc "A Grafana-like Terminal User Interface for Prometheus"
   homepage "https://github.com/fedexist/grafatui"
-  version "0.1.19"
+  version "0.1.20"
 
   if OS.mac?
     if Hardware::CPU.intel?
-      url "https://github.com/fedexist/grafatui/releases/download/v0.1.19/grafatui-x86_64-apple-darwin.tar.gz"
-      sha256 "4369b154779254961c373572f877bdf0cf113a8f1982d788455e9d081bcd3a29"
+      url "https://github.com/fedexist/grafatui/releases/download/v0.1.20/grafatui-x86_64-apple-darwin.tar.gz"
+      sha256 "878f1e7687bd56e37c189952dadf5a91c80c3c65bbfa1ea4e5b88c2450f9fdfb"
     elsif Hardware::CPU.arm?
-      url "https://github.com/fedexist/grafatui/releases/download/v0.1.19/grafatui-aarch64-apple-darwin.tar.gz"
-      sha256 "36cd165a9c1e2a025d03bb6361c7ec96951699d583dd450a29190853331cfe2c"
+      url "https://github.com/fedexist/grafatui/releases/download/v0.1.20/grafatui-aarch64-apple-darwin.tar.gz"
+      sha256 "faccaaa9ae306dc450f48d68eceab7290a600cd92f0df22cba289899be9bb65f"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/fedexist/grafatui/releases/download/v0.1.19/grafatui-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "259f8d22c7b6635c8bf7cbe6144628b79782cf9ae57b384d0380e123b9498ae8"
+      url "https://github.com/fedexist/grafatui/releases/download/v0.1.20/grafatui-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2e4559b0bb35156597d1fe6a97102d193bf6671072580dbc6fd3a04a148a5f8f"
     elsif Hardware::CPU.arm?
-      url "https://github.com/fedexist/grafatui/releases/download/v0.1.19/grafatui-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9707377029ee8519e31124207d099051ed3a237bbd475c869076d5d80552a8e8"
+      url "https://github.com/fedexist/grafatui/releases/download/v0.1.20/grafatui-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6127af77095bb22909a386c1fcf716cc62e957325a3a41294d3ec1fb1ea8aff2"
     end
   end
 
